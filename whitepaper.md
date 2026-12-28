@@ -1,21 +1,22 @@
 ---
 title: neforgeso
 subtitle: "The library that does not forget"  # quoted: a tagline may contain a colon; new-project refuses " and \
-version: "0.11"
+version: "0.12"
 status: Draft
 ---
 
 > [!NOTE]
-> v0.11, 2026-12-28: six copies of a text are the aim, five stay the minimum (decided, after a simulation of the draft).
+> v0.12, 2026-12-28 (all decided): numbers of copies, countries and witnesses are primes – at least five copies of a text, seven as the aim;
+> three and five for large media and for countries; five of seven witnesses. Ninety days of notice, how operators are admitted, what official
+> catalogues never list, PDF/A. Sections 4 and 7 are confirmed.
 > Before: checks also come from strangers, and nobody is a sponsor without agreeing, after the second review of the
 > protocol draft. Own code throughout, except where security rests on established libraries (decided). Tor, direct ways through routers and private networks from the first version on (decided); what a silent node does show, and who notices a loss, after the first
 > review of the protocol draft. Decided before: pledges for whole shelves, and silent nodes for operators in danger. A node of its own in Rust that
-> speaks several protocols, HTTPS and peer-to-peer (decided). The rest of sections 4 (how it works) and 7 (roadmap
-> with the pilot) is proposed. Decided by the maintainer – 2026-12-27: no cryptocurrency, blockchain not ruled out as a
+> speaks several protocols, HTTPS and peer-to-peer (decided). Decided by the maintainer – 2026-12-27: no cryptocurrency, blockchain not ruled out as a
 > technique; what many nodes or strong ones want to keep cannot be deleted; falkOSS first, a foundation later, forks welcome;
 > text instead of scans only where the rights are cleared. 2026-12-28: other media follow; no state decides; consent of
-> authors for official operators only; five copies, three for large media; pledges without end but with notice; one sponsor
-> with a copy; a log with three of five witnesses; EPUB for books, plain formats as they are; a yearly rebuild from a sample.
+> authors for official operators only; pledges without end but with notice; one sponsor
+> with a copy; EPUB for books, plain formats as they are; a yearly rebuild from a sample.
 > Everything else is proposed and not confirmed yet. Notes like this one and the section "Open points" stay in the
 > Markdown only – the PDF leaves them out. Statements that are not verified yet are marked **OPEN**.
 
@@ -119,16 +120,16 @@ both. If a group parts ways with the others, the works stay the same for everyon
 **The network has no command to delete.** Everyone can remove their own copy, nobody that of someone else. A work stays as
 long as many nodes want to keep it, or a few strong ones, such as a library or a foundation.
 
-- Whoever keeps works says so in a signed **pledge** – for a whole shelf, never for a single title (section 3.8). It has no end date, but a period of notice – six months, for example –
+- Whoever keeps works says so in a signed **pledge** – for a whole shelf, never for a single title (section 3.8). It has no end date, but a period of notice of ninety days
   so that the network finds a replacement in time. Institutions may promise a fixed term on top. If a node simply
   disappears, the regular checks notice it.
 - **One sponsor is enough:** a known operator who lists the work in a catalogue and keeps a copy of it. Otherwise what interests only a few would be missing: small
   languages, local history, inconvenient books.
 - **Popularity only adds copies**; it never decides whether the minimum is kept. The minimum is **five
   copies** with operators who are known and independent of each other, in several countries. Large works such as scans, sound
-  and film begin with **three**. For texts the network aims at **six**: weeks can pass until a loss is noticed and made good, and
-  the sixth copy bridges them. Anonymous nodes are welcome, but do not count. More countries matter as much as more copies: if all
-  copies stand in countries that ban a book at the same time, it is gone. **OPEN:** whether these numbers are enough – a pilot has
+  and film begin with **three**. The network aims at two more, **seven** and **five**: weeks can pass until a loss is noticed and made good, and
+  the further copies bridge them. Anonymous nodes are welcome, but do not count. More countries matter as much as more copies: if all
+  copies stand in countries that ban a book at the same time, it is gone. So they stand in at least three countries, and the aim is five. **OPEN:** whether these numbers are enough – a pilot has
   to show it.
 - **Operators may refuse.** Nobody has to keep what they do not want to, or may not. The network then looks for someone else.
 
@@ -138,8 +139,8 @@ The limit is intended: if everyone gives up a work, it is gone. A library is wha
 
 Works need no agreement: their fingerprint is their name. Catalogues and pledges are signed entries that can simply be
 merged, in any order. Only a few things need an order that everyone sees, above all when a key is replaced or withdrawn. For
-these there is a public log to which entries can only be added. Five independent witnesses in different countries watch over
-it, and three of them have to sign: two may fail or refuse, and the log goes on. The witnesses do not decide who is
+these there is a public log to which entries can only be added. Seven independent witnesses in different countries watch over
+it, and five of them have to sign: two may fail or refuse, and the log goes on. The witnesses do not decide who is
 right. They make sure that everyone sees the same.
 
 This needs no coin and no mining. A blockchain is not ruled out as a technique, but so far no task has been found that needs
@@ -152,9 +153,16 @@ smaller. The page images of one scanned edition of Goethe's *Faust* take 78.7 MB
 takes 0.19 MB.[^faust-epub] At about 0.7 MB per book, a million books of text would fit on a disk of one terabyte. Picture
 books, maps and sheet music save much less.
 
-**Books are stored as EPUB**, an open format, in a strict form: no scripts, and nothing loaded from elsewhere. A PDF for
-printing can be made from it on the reader's own device. What is plain text already stays as it is: notes, articles or
-documentation as text or Markdown need no EPUB around them. **OPEN:** the full list of formats.
+Three formats are enough for the written word:
+
+- **EPUB for books**, an open format, in a strict form: no scripts, and nothing loaded from elsewhere. A PDF for printing can be made
+  from it on the reader's own device.
+- **Plain text for everything that is text already:** notes, articles, documentation, data, source code, whether it is written as
+  Markdown, HTML, JSON or TOML. It is kept as it is. The reader sets only Markdown as a formatted page and shows all others as they
+  are written. So an HTML file can be kept, but it is not run like a web page and loads nothing.
+- **PDF/A where the layout matters,** as in journals, formulas and scores. It is a form of PDF made for keeping.
+
+Everything else is converted beforehand.
 
 Text is kept on as many nodes as possible. The scan is not thrown away. It is
 the evidence and the text a copy of it, so fewer nodes keep the scan as well. Every text shows how far it can be trusted:
@@ -162,7 +170,7 @@ recognised by a machine, corrected, or checked twice.
 
 **Other media are part of the plan.** What makes a work here – a package that never changes, a fingerprint, a record of its
 rights, an entry in a catalogue – does not depend on what is inside. A recording of a dying language, a photograph or a
-film can be kept like a book. What changes is the size: such works begin with three copies instead of five, with
+film can be kept like a book. What changes is the size: such works need at least three copies instead of five, with
 operators who have the space. neforgeso stays a library that preserves works; it is not meant to become a streaming service.
 **OPEN:** the formats for sound, images and film, and when they follow.
 
@@ -182,6 +190,10 @@ works and catalogues in the name of neforgeso. They commit themselves to it. We 
 protocol, and we do not want to. A protocol that could check permission would need someone who grants it, and whoever holds
 that switch can be put under pressure. We stand for a free internet: the protocol is open to all, and shows what rights a
 work is recorded with, but does not decide.
+
+**Two things official catalogues never list,** whatever the law of a country says: depictions of the sexual abuse of children, and private data that
+expose people against their will. Nothing else is on this list. A refusal goes into the public log with its reason, but without a word on
+the content. No state's ban is such a reason.
 
 With this freedom comes responsibility. All operators choose what they keep and answer for it themselves; no catalogue
 and no operator decides for all. **OPEN:** what operators of nodes, and those who publish the software, are liable for in
@@ -242,7 +254,7 @@ against our opinion. Whom readers and operators follow is their choice, not a se
 
 ## 4. How it works
 
-This section is a proposal for how the principles of section 3 can be built. Nothing of it exists as software yet.
+This section says how the principles of section 3 are to be built. Nothing of it exists as software yet.
 
 ### 4.1 The parts
 
@@ -252,7 +264,7 @@ This section is a proposal for how the principles of section 3 can be built. Not
 | **Catalogue** | signed entries: title, author, language, rights, and the fingerprint of the work | libraries, groups, anyone |
 | **Node** | open: keeps shelves, signs pledges, checks others and is checked; silent: keeps works and publishes nothing | volunteers, institutions |
 | **Log** | a public list to which entries can only be added | falkOSS at first; anyone can keep a copy |
-| **Witness** | confirms that the log was only added to | five independent bodies |
+| **Witness** | confirms that the log was only added to | seven independent bodies |
 | **Reader** | finds and shows works on the reader's own device | everyone |
 
 What describes a work is kept apart from the work. A wrong date in a catalogue can be corrected without changing the book. If
@@ -265,7 +277,7 @@ the text itself is corrected, the result is a new package that names the one bef
 2. **Listing.** The sponsor adds it to a signed catalogue, with the rights per country, and keeps the first copy. The sponsor
    confirms this in public, so nobody becomes one without agreeing.
 3. **Spreading.** Other nodes see that copies are missing, fetch the shelf on which the work stands, check the fingerprints and sign a pledge – until
-   there are six, or three for a large work.
+   there are seven, or five for a large work.
 4. **Checking.** Nodes test each other at regular intervals. Damaged copies are replaced from a good one.
 5. **Leaving.** Whoever wants to give up a work gives notice. The copy still counts until the notice ends, while others
    already look for a replacement.
@@ -280,6 +292,12 @@ another operator.
 
 Two nodes may pick the same shelf at the same time. Then there is one copy too many for a while. If it stays that way, one of them may
 leave early, so that the disks do not fill up with what is not needed.
+
+**Who is known.** Two known operators vouch for a new one, and falkOSS talks to them in person; the first operators falkOSS takes in itself. Private
+people agree that their name and country are on the list. The log, from which nothing can be removed, carries only an id. Nobody
+can prove from afar that somebody really keeps what they pledge, so this care protects more than any test.
+
+Whoever is in danger and wants to suggest a work does it through a person of trust in a safe place, who becomes the sponsor.
 
 ### 4.4 Checking and repairing
 
@@ -299,12 +317,12 @@ keys, new versions of the protocol, and every removal by an official operator, w
 readers never go into it.
 
 A witness signs a new state only if it continues the last one that this witness signed. The technique is known from other public
-logs, and an open specification exists.[^witness] A state is valid with three of five signatures, so the log goes on when two
+logs, and an open specification exists.[^witness] A state is valid with five of seven signatures, so the log goes on when two
 witnesses fail or refuse.
 
-The number has a price: a dishonest operator of the log needs only **one** dishonest witness to have two contradicting states
-signed. This cannot be undone quietly, however. Both states carry the signature of that witness, and whoever sees both holds the
-proof. Readers and nodes therefore compare the states they have seen.
+For two contradicting states to be signed, a dishonest operator of the log would need **three** dishonest witnesses. And this could not be undone
+quietly: both states carry the signatures of these three, and whoever sees both holds the proof. Readers and nodes therefore compare the
+states they have seen.
 
 ### 4.6 Finding and reading
 
@@ -420,12 +438,12 @@ There are no dates. Each step begins only when the one before it has shown what 
 |---|---|
 | **Works** | 1,000 books in the public domain as text, 100 of them also as a scan |
 | **Nodes** | 10, each with a different operator, in 5 countries |
-| **Copies** | 6 of every text, 5 at least; 3 of every scan |
-| **Log** | five witnesses, three signatures needed |
+| **Copies** | 7 of every text, 5 at least; 5 of every scan, 3 at least |
+| **Log** | seven witnesses, five signatures needed |
 | **Delivery** | HTTPS, peer-to-peer, through a gateway, directly through routers, in a private network, Tor, and a stick |
 
-It needs little space. At 0.7 MB per text and 79 MB per scan (one measured book each) all copies together take about 28 GB, less
-than 3 GB per node. The pilot does not test size, but whether the network looks after itself.
+It needs little space. At 0.7 MB per text and 79 MB per scan (one measured book each) all copies together take about 44 GB, less
+than 5 GB per node. The pilot does not test size, but whether the network looks after itself.
 
 It has passed when all of this has been shown:
 
@@ -441,7 +459,7 @@ It has passed when all of this has been shown:
 6. The log goes on while two witnesses are missing, and a forged second state is noticed.
 
 If a point fails, the result is published and the design is changed before the network grows. **OPEN:** who the ten operators and
-the five witnesses are. Finding them is likely to be harder than the software.
+the seven witnesses are. Finding them is likely to be harder than the software.
 
 ## Sources
 
@@ -469,23 +487,16 @@ The sources are in the footnotes, each with the day on which it was checked.
 
 ## Open points
 
-- OPEN: length of the notice for a pledge (six months is an example), size of the yearly sample.
-- OPEN: from what size a work counts as large (three copies instead of five).
-- OPEN: list of formats besides EPUB – plain text and Markdown are decided; the strict EPUB profile.
+- OPEN: size of the yearly sample.
+- OPEN: from what size a work counts as large (the draft of the protocol says 64 MiB).
+- OPEN: the strict profile for EPUB, and which level of PDF/A.
 - OPEN: liability of node operators (Germany, EU, countries of the pilot) – legal advice.
 - OPEN: personal data in works and requests for erasure (GDPR) in a network without a command to delete.
 - OPEN: talks with LOCKSS and Kiwix; licence, membership and suitability for small nodes.
-- OPEN: who counts as an official operator, what they sign, and what follows if they break it.
+- OPEN: what official operators sign, and what follows if they break it.
 - OPEN: number and size of the works in the public domain or under a free licence.
-- OPEN: works that no catalogue in the default settings should list (abuse, for example), and who decides on that list.
 - OPEN: "a million books on one terabyte" rests on one book of 0.7 MB (Moby Dick as EPUB) – measure a larger sample.
 - OPEN: other media – decided that they are to follow (maintainer); formats and order are not.
-- OPEN: which hash. With a node of our own, SHA-256 as in kernoid is the obvious choice; checking single parts of a file needs a
-  tree of hashes on top.
 - OPEN: decision of the falkOSS shareholders to take neforgeso on as a project; the foundation.
-- OPEN: confirmation of sections 4 and 7 by the maintainer.
-- OPEN: three of five witnesses keep the log going when two fail, but one dishonest witness is enough for two contradicting states;
-  four of five would need three, at the price of only one failure. Weigh again before the pilot.
 - OPEN: whether it helps or harms an operator before the law that nobody picks the single works on a shelf – legal advice.
 - OPEN: whether Arti can offer onion services safely enough; its own guide still warned of serious problems when checked.
-- OPEN: how nodes measure "known and independent"; how often they check each other.

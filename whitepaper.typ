@@ -4,11 +4,11 @@
 #show: neforgeso.with(
   title: "neforgeso",
   subtitle: [The library that does not forget],
-  version: "0.11",
+  version: "0.12",
   date: none,
   status: "Draft",
   stand: "2026-12-28",
-  rev: "2a50736",
+  rev: "dec03f8",
 )
 
 == 1. Summary
@@ -118,16 +118,16 @@ both. If a group parts ways with the others, the works stay the same for everyon
 #strong[The network has no command to delete.] Everyone can remove their own copy, nobody that of someone else. A work stays as
 long as many nodes want to keep it, or a few strong ones, such as a library or a foundation.
 
-- Whoever keeps works says so in a signed #strong[pledge] -- for a whole shelf, never for a single title (section 3.8). It has no end date, but a period of notice -- six months, for example --
+- Whoever keeps works says so in a signed #strong[pledge] -- for a whole shelf, never for a single title (section 3.8). It has no end date, but a period of notice of ninety days
   so that the network finds a replacement in time. Institutions may promise a fixed term on top. If a node simply
   disappears, the regular checks notice it.
 - #strong[One sponsor is enough:] a known operator who lists the work in a catalogue and keeps a copy of it. Otherwise what interests only a few would be missing: small
   languages, local history, inconvenient books.
 - #strong[Popularity only adds copies];; it never decides whether the minimum is kept. The minimum is #strong[five
   copies] with operators who are known and independent of each other, in several countries. Large works such as scans, sound
-  and film begin with #strong[three];. For texts the network aims at #strong[six];: weeks can pass until a loss is noticed and made good, and
-  the sixth copy bridges them. Anonymous nodes are welcome, but do not count. More countries matter as much as more copies: if all
-  copies stand in countries that ban a book at the same time, it is gone. #strong[OPEN:] whether these numbers are enough -- a pilot has
+  and film begin with #strong[three];. The network aims at two more, #strong[seven] and #strong[five];: weeks can pass until a loss is noticed and made good, and
+  the further copies bridge them. Anonymous nodes are welcome, but do not count. More countries matter as much as more copies: if all
+  copies stand in countries that ban a book at the same time, it is gone. So they stand in at least three countries, and the aim is five. #strong[OPEN:] whether these numbers are enough -- a pilot has
   to show it.
 - #strong[Operators may refuse.] Nobody has to keep what they do not want to, or may not. The network then looks for someone else.
 
@@ -137,8 +137,8 @@ The limit is intended: if everyone gives up a work, it is gone. A library is wha
 <34-as-little-agreement-as-possible>
 Works need no agreement: their fingerprint is their name. Catalogues and pledges are signed entries that can simply be
 merged, in any order. Only a few things need an order that everyone sees, above all when a key is replaced or withdrawn. For
-these there is a public log to which entries can only be added. Five independent witnesses in different countries watch over
-it, and three of them have to sign: two may fail or refuse, and the log goes on. The witnesses do not decide who is
+these there is a public log to which entries can only be added. Seven independent witnesses in different countries watch over
+it, and five of them have to sign: two may fail or refuse, and the log goes on. The witnesses do not decide who is
 right. They make sure that everyone sees the same.
 
 This needs no coin and no mining. A blockchain is not ruled out as a technique, but so far no task has been found that needs
@@ -151,9 +151,16 @@ smaller. The page images of one scanned edition of Goethe\'s #emph[Faust] take 7
 takes 0.19 MB.#footnote[Project Gutenberg, EPUB, size checked 2026-12-27: #link("https://www.gutenberg.org/ebooks/2229");] At about 0.7 MB per book, a million books of text would fit on a disk of one terabyte. Picture
 books, maps and sheet music save much less.
 
-#strong[Books are stored as EPUB];, an open format, in a strict form: no scripts, and nothing loaded from elsewhere. A PDF for
-printing can be made from it on the reader\'s own device. What is plain text already stays as it is: notes, articles or
-documentation as text or Markdown need no EPUB around them. #strong[OPEN:] the full list of formats.
+Three formats are enough for the written word:
+
+- #strong[EPUB for books];, an open format, in a strict form: no scripts, and nothing loaded from elsewhere. A PDF for printing can be made
+  from it on the reader\'s own device.
+- #strong[Plain text for everything that is text already:] notes, articles, documentation, data, source code, whether it is written as
+  Markdown, HTML, JSON or TOML. It is kept as it is. The reader sets only Markdown as a formatted page and shows all others as they
+  are written. So an HTML file can be kept, but it is not run like a web page and loads nothing.
+- #strong[PDF/A where the layout matters,] as in journals, formulas and scores. It is a form of PDF made for keeping.
+
+Everything else is converted beforehand.
 
 Text is kept on as many nodes as possible. The scan is not thrown away. It is
 the evidence and the text a copy of it, so fewer nodes keep the scan as well. Every text shows how far it can be trusted:
@@ -161,7 +168,7 @@ recognised by a machine, corrected, or checked twice.
 
 #strong[Other media are part of the plan.] What makes a work here -- a package that never changes, a fingerprint, a record of its
 rights, an entry in a catalogue -- does not depend on what is inside. A recording of a dying language, a photograph or a
-film can be kept like a book. What changes is the size: such works begin with three copies instead of five, with
+film can be kept like a book. What changes is the size: such works need at least three copies instead of five, with
 operators who have the space. neforgeso stays a library that preserves works; it is not meant to become a streaming service.
 #strong[OPEN:] the formats for sound, images and film, and when they follow.
 
@@ -181,6 +188,10 @@ works and catalogues in the name of neforgeso. They commit themselves to it. We 
 protocol, and we do not want to. A protocol that could check permission would need someone who grants it, and whoever holds
 that switch can be put under pressure. We stand for a free internet: the protocol is open to all, and shows what rights a
 work is recorded with, but does not decide.
+
+#strong[Two things official catalogues never list,] whatever the law of a country says: depictions of the sexual abuse of children, and private data that
+expose people against their will. Nothing else is on this list. A refusal goes into the public log with its reason, but without a word on
+the content. No state\'s ban is such a reason.
 
 With this freedom comes responsibility. All operators choose what they keep and answer for it themselves; no catalogue
 and no operator decides for all. #strong[OPEN:] what operators of nodes, and those who publish the software, are liable for in
@@ -241,7 +252,7 @@ against our opinion. Whom readers and operators follow is their choice, not a se
 
 == 4. How it works
 <4-how-it-works>
-This section is a proposal for how the principles of section 3 can be built. Nothing of it exists as software yet.
+This section says how the principles of section 3 are to be built. Nothing of it exists as software yet.
 
 === 4.1 The parts
 <41-the-parts>
@@ -255,7 +266,7 @@ This section is a proposal for how the principles of section 3 can be built. Not
     [#strong[Catalogue];], [signed entries: title, author, language, rights, and the fingerprint of the work], [libraries, groups, anyone],
     [#strong[Node];], [open: keeps shelves, signs pledges, checks others and is checked; silent: keeps works and publishes nothing], [volunteers, institutions],
     [#strong[Log];], [a public list to which entries can only be added], [falkOSS at first; anyone can keep a copy],
-    [#strong[Witness];], [confirms that the log was only added to], [five independent bodies],
+    [#strong[Witness];], [confirms that the log was only added to], [seven independent bodies],
     [#strong[Reader];], [finds and shows works on the reader\'s own device], [everyone],
   )]
   , kind: table
@@ -271,7 +282,7 @@ the text itself is corrected, the result is a new package that names the one bef
 + #strong[Listing.] The sponsor adds it to a signed catalogue, with the rights per country, and keeps the first copy. The sponsor
   confirms this in public, so nobody becomes one without agreeing.
 + #strong[Spreading.] Other nodes see that copies are missing, fetch the shelf on which the work stands, check the fingerprints and sign a pledge -- until
-  there are six, or three for a large work.
+  there are seven, or five for a large work.
 + #strong[Checking.] Nodes test each other at regular intervals. Damaged copies are replaced from a good one.
 + #strong[Leaving.] Whoever wants to give up a work gives notice. The copy still counts until the notice ends, while others
   already look for a replacement.
@@ -286,6 +297,12 @@ another operator.
 
 Two nodes may pick the same shelf at the same time. Then there is one copy too many for a while. If it stays that way, one of them may
 leave early, so that the disks do not fill up with what is not needed.
+
+#strong[Who is known.] Two known operators vouch for a new one, and falkOSS talks to them in person; the first operators falkOSS takes in itself. Private
+people agree that their name and country are on the list. The log, from which nothing can be removed, carries only an id. Nobody
+can prove from afar that somebody really keeps what they pledge, so this care protects more than any test.
+
+Whoever is in danger and wants to suggest a work does it through a person of trust in a safe place, who becomes the sponsor.
 
 === 4.4 Checking and repairing
 <44-checking-and-repairing>
@@ -305,12 +322,12 @@ keys, new versions of the protocol, and every removal by an official operator, w
 readers never go into it.
 
 A witness signs a new state only if it continues the last one that this witness signed. The technique is known from other public
-logs, and an open specification exists.#footnote[C2SP, \"Transparency Log Cosignatures\", checked 2026-12-28: #link("https://c2sp.org/tlog-cosignature");] A state is valid with three of five signatures, so the log goes on when two
+logs, and an open specification exists.#footnote[C2SP, \"Transparency Log Cosignatures\", checked 2026-12-28: #link("https://c2sp.org/tlog-cosignature");] A state is valid with five of seven signatures, so the log goes on when two
 witnesses fail or refuse.
 
-The number has a price: a dishonest operator of the log needs only #strong[one] dishonest witness to have two contradicting states
-signed. This cannot be undone quietly, however. Both states carry the signature of that witness, and whoever sees both holds the
-proof. Readers and nodes therefore compare the states they have seen.
+For two contradicting states to be signed, a dishonest operator of the log would need #strong[three] dishonest witnesses. And this could not be undone
+quietly: both states carry the signatures of these three, and whoever sees both holds the proof. Readers and nodes therefore compare the
+states they have seen.
 
 === 4.6 Finding and reading
 <46-finding-and-reading>
@@ -451,15 +468,15 @@ There are no dates. Each step begins only when the one before it has shown what 
     table.hline(),
     [#strong[Works];], [1,000 books in the public domain as text, 100 of them also as a scan],
     [#strong[Nodes];], [10, each with a different operator, in 5 countries],
-    [#strong[Copies];], [6 of every text, 5 at least; 3 of every scan],
-    [#strong[Log];], [five witnesses, three signatures needed],
+    [#strong[Copies];], [7 of every text, 5 at least; 5 of every scan, 3 at least],
+    [#strong[Log];], [seven witnesses, five signatures needed],
     [#strong[Delivery];], [HTTPS, peer-to-peer, through a gateway, directly through routers, in a private network, Tor, and a stick],
   )]
   , kind: table
   )
 
-It needs little space. At 0.7 MB per text and 79 MB per scan (one measured book each) all copies together take about 28 GB, less
-than 3 GB per node. The pilot does not test size, but whether the network looks after itself.
+It needs little space. At 0.7 MB per text and 79 MB per scan (one measured book each) all copies together take about 44 GB, less
+than 5 GB per node. The pilot does not test size, but whether the network looks after itself.
 
 It has passed when all of this has been shown:
 
@@ -475,7 +492,7 @@ It has passed when all of this has been shown:
 + The log goes on while two witnesses are missing, and a forged second state is noticed.
 
 If a point fails, the result is published and the design is changed before the network grows. #strong[OPEN:] who the ten operators and
-the five witnesses are. Finding them is likely to be harder than the software.
+the seven witnesses are. Finding them is likely to be harder than the software.
 
 == Sources
 <sources>
