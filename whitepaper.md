@@ -1,12 +1,13 @@
 ---
 title: neforgeso
 subtitle: "The library that does not forget"  # quoted: a tagline may contain a colon; new-project refuses " and \
-version: "0.10"
+version: "0.11"
 status: Draft
 ---
 
 > [!NOTE]
-> v0.10, 2026-12-28: checks also come from strangers, and nobody is a sponsor without agreeing, after the second review of the
+> v0.11, 2026-12-28: six copies of a text are the aim, five stay the minimum (decided, after a simulation of the draft).
+> Before: checks also come from strangers, and nobody is a sponsor without agreeing, after the second review of the
 > protocol draft. Own code throughout, except where security rests on established libraries (decided). Tor, direct ways through routers and private networks from the first version on (decided); what a silent node does show, and who notices a loss, after the first
 > review of the protocol draft. Decided before: pledges for whole shelves, and silent nodes for operators in danger. A node of its own in Rust that
 > speaks several protocols, HTTPS and peer-to-peer (decided). The rest of sections 4 (how it works) and 7 (roadmap
@@ -125,8 +126,10 @@ long as many nodes want to keep it, or a few strong ones, such as a library or a
   languages, local history, inconvenient books.
 - **Popularity only adds copies**; it never decides whether the minimum is kept. The minimum is **five
   copies** with operators who are known and independent of each other, in several countries. Large works such as scans, sound
-  and film begin with **three**. Anonymous nodes are welcome, but do not count towards it. **OPEN:** whether these numbers are
-  enough – a pilot has to show it.
+  and film begin with **three**. For texts the network aims at **six**: weeks can pass until a loss is noticed and made good, and
+  the sixth copy bridges them. Anonymous nodes are welcome, but do not count. More countries matter as much as more copies: if all
+  copies stand in countries that ban a book at the same time, it is gone. **OPEN:** whether these numbers are enough – a pilot has
+  to show it.
 - **Operators may refuse.** Nobody has to keep what they do not want to, or may not. The network then looks for someone else.
 
 The limit is intended: if everyone gives up a work, it is gone. A library is what people want to keep.
@@ -262,7 +265,7 @@ the text itself is corrected, the result is a new package that names the one bef
 2. **Listing.** The sponsor adds it to a signed catalogue, with the rights per country, and keeps the first copy. The sponsor
    confirms this in public, so nobody becomes one without agreeing.
 3. **Spreading.** Other nodes see that copies are missing, fetch the shelf on which the work stands, check the fingerprints and sign a pledge – until
-   there are five, or three for a large work.
+   there are six, or three for a large work.
 4. **Checking.** Nodes test each other at regular intervals. Damaged copies are replaced from a good one.
 5. **Leaving.** Whoever wants to give up a work gives notice. The copy still counts until the notice ends, while others
    already look for a replacement.
@@ -417,11 +420,11 @@ There are no dates. Each step begins only when the one before it has shown what 
 |---|---|
 | **Works** | 1,000 books in the public domain as text, 100 of them also as a scan |
 | **Nodes** | 10, each with a different operator, in 5 countries |
-| **Copies** | 5 of every text, 3 of every scan |
+| **Copies** | 6 of every text, 5 at least; 3 of every scan |
 | **Log** | five witnesses, three signatures needed |
 | **Delivery** | HTTPS, peer-to-peer, through a gateway, directly through routers, in a private network, Tor, and a stick |
 
-It needs little space. At 0.7 MB per text and 79 MB per scan (one measured book each) all copies together take about 27 GB, less
+It needs little space. At 0.7 MB per text and 79 MB per scan (one measured book each) all copies together take about 28 GB, less
 than 3 GB per node. The pilot does not test size, but whether the network looks after itself.
 
 It has passed when all of this has been shown:
