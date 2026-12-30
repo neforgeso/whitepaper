@@ -4,11 +4,11 @@
 #show: neforgeso.with(
   title: "neforgeso",
   subtitle: [The library that does not forget],
-  version: "0.13",
+  version: "0.14",
   date: none,
   status: "Draft",
   stand: "2026-12-30",
-  rev: "78655e3",
+  rev: "bb0ee9d",
 )
 
 #emph[This paper says why neforgeso exists and what it wants to become. What it can do today is in the
@@ -209,6 +209,11 @@ ne + forgeso           → neforgeso
 #emph[neforgeso] is Esperanto. #emph[Forgesi] is to forget, #emph[forgeso] is forgetting, and #emph[ne] is not: neforgeso is not
 forgetting -- what a library is for. The forget-me-not is called #emph[neforgesumino] \[17\], which is why one blooms in the crown of
 the tree in the logo. Say #emph[ne-for-GE-so];, with a hard g as in #emph[get] \[18\].
+
+The mark is a tree whose crown is a cloud: knowledge kept in many places, and rooted all the same. Its trunk is made
+of three books. The outer two grow into branches and roots, the blue one in the middle is the stem of the
+forget-me-not. Around the crown a ring joins four smaller flowers, the people who keep the copies. None of them holds
+the tree alone.
 
 == Sources
 <sources>

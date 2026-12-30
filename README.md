@@ -4,7 +4,7 @@ The whitepaper of **neforgeso** – the library that does not forget. A [falkOSS
 
 | File | Content | Status |
 |---|---|---|
-| [whitepaper.md](whitepaper.md) | the whitepaper – the only source | v0.13, draft |
+| [whitepaper.md](whitepaper.md) | the whitepaper – the only source | v0.14, draft |
 | [whitepaper.pdf](whitepaper.pdf) | set with Typst from the Markdown | generated |
 
 ## Building
