@@ -28,14 +28,20 @@ who went looking found 174 open access journals that had vanished from the web b
 regions [1]. Everyone had been free to read them. To see to it that they last was, it seems, nobody's task. In a sample of
 more than seven million scholarly works, about 28 % appeared to be kept in none of the archives examined [2].
 
-**Sometimes it does have an enemy.** From April 2017 to January 2020, for 991 days, Wikipedia could not be reached in Turkey
-in the usual way [3]. The encyclopaedia was unharmed; it had been cut off, and one address was enough for that. Where reading
-itself is watched, it is worse still: there, merely asking a server for a certain title can put a person in danger.
+**Sometimes it does have an enemy.** From April 2017 to January 2020, for 991 days, Wikipedia could not be reached in
+Turkey in the usual way [3]. The encyclopaedia was unharmed; it had been cut off, and one address was enough for that.
+Where reading itself is watched, it is worse still: there, whoever asks a server for a certain title has to reckon
+with someone taking note of it.
 
 **And sometimes it is only bad luck.** On 9 October 2024 the Internet Archive was attacked. Four days passed until its memory of
 the web was back, and twelve until archive.org could at least be read again [4]. That is no reproach. The Internet Archive is one
 of the great libraries of our time, and the search for the vanished journals relied on it [1]. But if so much
 hangs on one house, its bad day is everybody's bad day.
+
+**And sometimes the copy was never one's own.** In July 2009 people who had bought two novels by George Orwell for
+their Kindle found them gone. The seller had not had the rights to these editions, so Amazon deleted them from the
+devices and refunded the price [5]. One of the two was *Nineteen Eighty-Four*. Nobody could have taken a printed book
+from the shelf that way.
 
 The obvious answer is: make copies. It is only half an answer. Copies that nobody checks decay without anyone noticing.
 Copies that nobody counts are missed only when the last one is gone. And a heap of files without a catalogue is not a library:
@@ -47,29 +53,29 @@ What is missing is not storage. It is somebody who notices.
 
 For centuries books survived because there were many of them. In February 1791 Thomas Jefferson wrote to a collector of old
 documents that one should save what remains "not by vaults and locks", but by multiplying the copies until no accident could reach
-them all [5]. Nobody had to organise that. Every library that bought a book was, without intending it, a further safe place for it.
+them all [6]. Nobody had to organise that. Every library that bought a book was, without intending it, a further safe place for it.
 
 Where the state did not want a book, its readers took over. In the Soviet Union people typed forbidden texts through several
 layers of carbon paper and gave the copies to friends, who typed them again. If the police found such pages, they could mean
-arrest [6]. It was slow, full of typing errors, and could hardly be stopped: there was no place where one could have switched it
+arrest [7]. It was slow, full of typing errors, and could hardly be stopped: there was no place where one could have switched it
 off.
 
 Then came the net, and with it an old dream seemed fulfilled. In 1971 Michael Hart typed the American Declaration of Independence into
 a mainframe in Illinois and founded Project Gutenberg on a simple thought: what has once been entered into a computer can be copied
-without limit, so everybody can have a copy [7].
+without limit, so everybody can have a copy [8].
 
 It turned out otherwise. Just because everyone *can* have a copy, hardly anyone does. Why keep a book if it is a click away? In place
 of a thousand shelves came one address. We gained that every book can be read everywhere at once, and lost, almost unnoticed,
 **the thousand other places where it used to stand**.
 
 Libraries were the first to see it. LOCKSS, begun at Stanford, brought the old principle into the new world: libraries keep copies of
-their own, compare them with each other regularly and repair the damaged ones [8]. That thought is right. It has only not yet
+their own, compare them with each other regularly and repair the damaged ones [9]. That thought is right. It has only not yet
 reached those who have no library behind them.
 
 ## 3. What there is today
 
 **LOCKSS and CLOCKSS** are the great model. In CLOCKSS twelve storage nodes at academic institutions around the world audit each other,
-and if a publication is no longer to be had, the archive can open it to all under a free licence [9]. This is careful, proven work for
+and if a publication is no longer to be had, the archive can open it to all under a free licence [10]. This is careful, proven work for
 scholarly publications, carried by publishers and institutions. A novel, a village chronicle or a banned poem is not
 what it was made for.
 
@@ -77,12 +83,12 @@ what it was made for.
 that one organisation has to: pay, defend itself in court, repel attacks.
 
 **Kiwix** takes the opposite way and brings Wikipedia, the books of Project Gutenberg and much more to where there is no internet: to
-remote villages, refugee camps, ships [10]. Whoever has such a copy has it, whatever happens to the net. But no copy knows of the
+remote villages, refugee camps, ships [11]. Whoever has such a copy has it, whatever happens to the net. But no copy knows of the
 others, and nobody counts them.
 
 **Networks without a centre** have solved the finding, but not the keeping. The documentation of IPFS says plainly that nothing in it is
-guaranteed to stay available for good; what nobody holds on to is cleared away [11]. Freenet's own whitepaper likewise names it as an
-unsolved problem that what nobody asks for can vanish from every device [12]. That is exactly backwards for a library. The book
+guaranteed to stay available for good; what nobody holds on to is cleared away [12]. Freenet's own whitepaper likewise names it as an
+unsolved problem that what nobody asks for can vanish from every device [13]. That is exactly backwards for a library. The book
 that no one has asked for in ten years is the one that needs it.
 
 Each of these projects solves a part, and neforgeso wants to learn from all of them and, where possible, work with them. What we have not
@@ -178,8 +184,8 @@ ne + forgeso           → neforgeso
 ```
 
 *neforgeso* is Esperanto. *Forgesi* is to forget, *forgeso* is forgetting, and *ne* is not: neforgeso is not
-forgetting – what a library is for. The forget-me-not is called *neforgesumino* [13], which is why one blooms in the crown of
-the tree in the logo. Say *ne-for-GE-so*, with a hard g as in *get* [14].
+forgetting – what a library is for. The forget-me-not is called *neforgesumino* [14], which is why one blooms in the crown of
+the tree in the logo. Say *ne-for-GE-so*, with a hard g as in *get* [15].
 
 ## Sources
 
@@ -198,30 +204,34 @@ works; not every archive was examined, and the repositories of universities are 
 [4] Internet Archive, *Internet Archive Services Update: 2024-10-21*.
 <https://blog.archive.org/2024/10/21/internet-archive-services-update-2024-10-21/>
 
-[5] Thomas Jefferson to Ebenezer Hazard, 18 February 1791, quoted in *Thomas Jefferson Describes Printing as a Way to Preserve
+[5] D. Pogue, *Some E-Books Are More Equal Than Others*, The New York Times, 17 July 2009, with the editor's note on the
+unauthorized editions.
+<https://archive.nytimes.com/pogue.blogs.nytimes.com/2009/07/17/some-e-books-are-more-equal-than-others/>
+
+[6] Thomas Jefferson to Ebenezer Hazard, 18 February 1791, quoted in *Thomas Jefferson Describes Printing as a Way to Preserve
 Information*, History of Information. <https://historyofinformation.com/detail.php?id=432>
 
-[6] *Samizdat*, Encyclopedia.com, with articles by B. Nathans (Encyclopedia of Modern Europe) and N. Lupinin (Encyclopedia of Russian
+[7] *Samizdat*, Encyclopedia.com, with articles by B. Nathans (Encyclopedia of Modern Europe) and N. Lupinin (Encyclopedia of Russian
 History).
 <https://www.encyclopedia.com/history/modern-europe/russian-soviet-and-cis-history/samizdat>
 
-[7] Project Gutenberg, *History and Philosophy*. <https://www.gutenberg.org/about/background/history_and_philosophy.html>
+[8] Project Gutenberg, *History and Philosophy*. <https://www.gutenberg.org/about/background/history_and_philosophy.html>
 
-[8] LOCKSS, *How LOCKSS Works* and *About*. <https://www.lockss.org/use-lockss/how-lockss-works>, <https://www.lockss.org/about>
+[9] LOCKSS, *How LOCKSS Works* and *About*. <https://www.lockss.org/use-lockss/how-lockss-works>, <https://www.lockss.org/about>
 
-[9] CLOCKSS, *How CLOCKSS Works*. <https://clockss.org/how-clockss-works/>
+[10] CLOCKSS, *How CLOCKSS Works*. <https://clockss.org/how-clockss-works/>
 
-[10] Kiwix, *About*. <https://kiwix.org/en/about/>
+[11] Kiwix, *About*. <https://kiwix.org/en/about/>
 
-[11] IPFS, documentation, *Persistence, permanence, and pinning*. <https://docs.ipfs.tech/concepts/persistence/>
+[12] IPFS, documentation, *Persistence, permanence, and pinning*. <https://docs.ipfs.tech/concepts/persistence/>
 
-[12] *Freenet*, whitepaper of 9 November 2026, "Durable storage of cold state" and "Open Problems".
+[13] *Freenet*, whitepaper of 9 November 2026, "Durable storage of cold state" and "Open Problems".
 <https://freenet.org/pdf/freenet-whitepaper.pdf>
 
-[13] Reta Vortaro, article *forges/i* (with *forgeso* and *neforgesumino*).
+[14] Reta Vortaro, article *forges/i* (with *forgeso* and *neforgesumino*).
 <https://www.reta-vortaro.de/revo/art/forges.html>
 
-[14] Fundamento de Esperanto, grammar, English edition (alphabet; rule 10, the accent).
+[15] Fundamento de Esperanto, grammar, English edition (alphabet; rule 10, the accent).
 <https://www.akademio-de-esperanto.org/fundamento/gramatiko_angla.html> (retrieved 2026-12-28)
 
 ---
