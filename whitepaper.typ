@@ -8,7 +8,7 @@
   date: none,
   status: "Draft",
   stand: "2026-12-30",
-  rev: "cd637dc",
+  rev: "4d52feb",
 )
 
 #emph[This paper says why neforgeso exists and what it wants to become. What it can do today is in the
@@ -80,8 +80,9 @@ and if a publication is no longer to be had, the archive can open it to all unde
 scholarly publications, carried by publishers and institutions. A novel, a village chronicle or a banned poem is not
 what it was made for.
 
-#strong[The Internet Archive] collects with a breadth nobody else achieves. It is one organisation, and must be able to do everything
-that one organisation has to: pay, defend itself in court, repel attacks.
+#strong[The Internet Archive] collects with a breadth nobody else achieves. It is one organisation, and must be able to do
+everything that one organisation has to: pay, defend itself in court, repel attacks. neforgeso does not want to
+replace it. It wants such houses to have neighbours.
 
 #strong[Kiwix] takes the opposite way and brings Wikipedia, the books of Project Gutenberg and much more to where there is no internet: to
 remote villages, refugee camps, ships \[13\]. Whoever has such a copy has it, whatever happens to the net. But no copy knows of the
@@ -91,6 +92,11 @@ others, and nobody counts them.
 guaranteed to stay available for good; what nobody holds on to is cleared away \[14\]. Freenet\'s own whitepaper likewise names it as an
 unsolved problem that what nobody asks for can vanish from every device \[15\]. That is exactly backwards for a library. The book
 that no one has asked for in ten years is the one that needs it.
+
+#strong[Arweave] promises to keep what others clear away: pay once, store forever. The fee goes into a common fund in the
+network\'s own currency, and those who store are paid from it over time \[16\]. It is a serious answer to the right
+question. But it rests on the hope that the currency keeps its worth and storage keeps getting cheaper. And whoever
+has nothing to pay with cannot have anything kept.
 
 Each of these projects solves a part, and neforgeso wants to learn from all of them and, where possible, work with them. What we have not
 found is the whole: works that everyone can check, catalogues among which one can choose, copies that are counted and replaced, and a
@@ -185,8 +191,8 @@ ne + forgeso           → neforgeso
 ```
 
 #emph[neforgeso] is Esperanto. #emph[Forgesi] is to forget, #emph[forgeso] is forgetting, and #emph[ne] is not: neforgeso is not
-forgetting -- what a library is for. The forget-me-not is called #emph[neforgesumino] \[16\], which is why one blooms in the crown of
-the tree in the logo. Say #emph[ne-for-GE-so];, with a hard g as in #emph[get] \[17\].
+forgetting -- what a library is for. The forget-me-not is called #emph[neforgesumino] \[17\], which is why one blooms in the crown of
+the tree in the logo. Say #emph[ne-for-GE-so];, with a hard g as in #emph[get] \[18\].
 
 == Sources
 <sources>
@@ -235,8 +241,11 @@ History).
 \[15\] #emph[Freenet];, whitepaper of 9 November 2026, \"Durable storage of cold state\" and \"Open Problems\".
 #link("https://freenet.org/pdf/freenet-whitepaper.pdf")
 
-\[16\] Reta Vortaro, article #emph[forges/i] (with #emph[forgeso] and #emph[neforgesumino];).
+\[16\] Arweave, documentation, #emph[Motivation] and #emph[Overview];. #link("https://docs.arweave.org/developers/development/motivation");,
+#link("https://docs.arweave.org/developers/development/overview")
+
+\[17\] Reta Vortaro, article #emph[forges/i] (with #emph[forgeso] and #emph[neforgesumino];).
 #link("https://www.reta-vortaro.de/revo/art/forges.html")
 
-\[17\] Fundamento de Esperanto, grammar, English edition (alphabet; rule 10, the accent).
+\[18\] Fundamento de Esperanto, grammar, English edition (alphabet; rule 10, the accent).
 #link("https://www.akademio-de-esperanto.org/fundamento/gramatiko_angla.html") (retrieved 2026-12-28)
