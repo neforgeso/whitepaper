@@ -8,7 +8,7 @@
   date: none,
   status: "Draft",
   stand: "2026-12-30",
-  rev: "23eea07",
+  rev: "cd637dc",
 )
 
 #emph[This paper says why neforgeso exists and what it wants to become. What it can do today is in the
@@ -52,27 +52,31 @@ For centuries books survived because there were many of them. In February 1791 T
 documents that one should save what remains \"not by vaults and locks\", but by multiplying the copies until no accident could reach
 them all \[6\]. Nobody had to organise that. Every library that bought a book was, without intending it, a further safe place for it.
 
+In May 1933 students in Germany burned tens of thousands of books \[7\]. A year later exiles in Paris opened a library
+that collected what had been banned and burned \[8\]. It could be done because the fires had reached one country, and
+the books stood in others, too.
+
 Where the state did not want a book, its readers took over. In the Soviet Union people typed forbidden texts through several
 layers of carbon paper and gave the copies to friends, who typed them again. If the police found such pages, they could mean
-arrest \[7\]. It was slow, full of typing errors, and could hardly be stopped: there was no place where one could have switched it
+arrest \[9\]. It was slow, full of typing errors, and could hardly be stopped: there was no place where one could have switched it
 off.
 
 Then came the net, and with it an old dream seemed fulfilled. In 1971 Michael Hart typed the American Declaration of Independence into
 a mainframe in Illinois and founded Project Gutenberg on a simple thought: what has once been entered into a computer can be copied
-without limit, so everybody can have a copy \[8\].
+without limit, so everybody can have a copy \[10\].
 
-It turned out otherwise. Just because everyone #emph[can] have a copy, hardly anyone does. Why keep a book if it is a click away? In place
-of a thousand shelves came one address. We gained that every book can be read everywhere at once, and lost, almost unnoticed,
-#strong[the thousand other places where it used to stand];.
+It turned out otherwise. Just because everyone #emph[can] have a copy, hardly anyone does. Why keep a book if it is a click
+away? In place of a thousand shelves came one address. We gained that a book can be read everywhere at once, and lost,
+almost unnoticed, #strong[the thousand other places where it used to stand];.
 
 Libraries were the first to see it. LOCKSS, begun at Stanford, brought the old principle into the new world: libraries keep copies of
-their own, compare them with each other regularly and repair the damaged ones \[9\]. That thought is right. It has only not yet
+their own, compare them with each other regularly and repair the damaged ones \[11\]. That thought is right. It has only not yet
 reached those who have no library behind them.
 
 == 3. What there is today
 <3-what-there-is-today>
 #strong[LOCKSS and CLOCKSS] are the great model. In CLOCKSS twelve storage nodes at academic institutions around the world audit each other,
-and if a publication is no longer to be had, the archive can open it to all under a free licence \[10\]. This is careful, proven work for
+and if a publication is no longer to be had, the archive can open it to all under a free licence \[12\]. This is careful, proven work for
 scholarly publications, carried by publishers and institutions. A novel, a village chronicle or a banned poem is not
 what it was made for.
 
@@ -80,12 +84,12 @@ what it was made for.
 that one organisation has to: pay, defend itself in court, repel attacks.
 
 #strong[Kiwix] takes the opposite way and brings Wikipedia, the books of Project Gutenberg and much more to where there is no internet: to
-remote villages, refugee camps, ships \[11\]. Whoever has such a copy has it, whatever happens to the net. But no copy knows of the
+remote villages, refugee camps, ships \[13\]. Whoever has such a copy has it, whatever happens to the net. But no copy knows of the
 others, and nobody counts them.
 
 #strong[Networks without a centre] have solved the finding, but not the keeping. The documentation of IPFS says plainly that nothing in it is
-guaranteed to stay available for good; what nobody holds on to is cleared away \[12\]. Freenet\'s own whitepaper likewise names it as an
-unsolved problem that what nobody asks for can vanish from every device \[13\]. That is exactly backwards for a library. The book
+guaranteed to stay available for good; what nobody holds on to is cleared away \[14\]. Freenet\'s own whitepaper likewise names it as an
+unsolved problem that what nobody asks for can vanish from every device \[15\]. That is exactly backwards for a library. The book
 that no one has asked for in ten years is the one that needs it.
 
 Each of these projects solves a part, and neforgeso wants to learn from all of them and, where possible, work with them. What we have not
@@ -181,8 +185,8 @@ ne + forgeso           → neforgeso
 ```
 
 #emph[neforgeso] is Esperanto. #emph[Forgesi] is to forget, #emph[forgeso] is forgetting, and #emph[ne] is not: neforgeso is not
-forgetting -- what a library is for. The forget-me-not is called #emph[neforgesumino] \[14\], which is why one blooms in the crown of
-the tree in the logo. Say #emph[ne-for-GE-so];, with a hard g as in #emph[get] \[15\].
+forgetting -- what a library is for. The forget-me-not is called #emph[neforgesumino] \[16\], which is why one blooms in the crown of
+the tree in the logo. Say #emph[ne-for-GE-so];, with a hard g as in #emph[get] \[17\].
 
 == Sources
 <sources>
@@ -208,25 +212,31 @@ unauthorized editions.
 \[6\] Thomas Jefferson to Ebenezer Hazard, 18 February 1791, quoted in #emph[Thomas Jefferson Describes Printing as a Way to Preserve
 Information];, History of Information. #link("https://historyofinformation.com/detail.php?id=432")
 
-\[7\] #emph[Samizdat];, Encyclopedia.com, with articles by B. Nathans (Encyclopedia of Modern Europe) and N. Lupinin (Encyclopedia of Russian
+\[7\] United States Holocaust Memorial Museum, #emph[Book Burning];, Holocaust Encyclopedia.
+#link("https://encyclopedia.ushmm.org/content/en/article/book-burning")
+
+\[8\] N. von Merveldt, #emph[Books Cannot Be Killed by Fire];, Library Trends, 2007; abstract, on the German Freedom Library in Paris,
+founded in 1934. #link("https://doi.org/10.1353/lib.2007.0026")
+
+\[9\] #emph[Samizdat];, Encyclopedia.com, with articles by B. Nathans (Encyclopedia of Modern Europe) and N. Lupinin (Encyclopedia of Russian
 History).
 #link("https://www.encyclopedia.com/history/modern-europe/russian-soviet-and-cis-history/samizdat")
 
-\[8\] Project Gutenberg, #emph[History and Philosophy];. #link("https://www.gutenberg.org/about/background/history_and_philosophy.html")
+\[10\] Project Gutenberg, #emph[History and Philosophy];. #link("https://www.gutenberg.org/about/background/history_and_philosophy.html")
 
-\[9\] LOCKSS, #emph[How LOCKSS Works] and #emph[About];. #link("https://www.lockss.org/use-lockss/how-lockss-works");, #link("https://www.lockss.org/about")
+\[11\] LOCKSS, #emph[How LOCKSS Works] and #emph[About];. #link("https://www.lockss.org/use-lockss/how-lockss-works");, #link("https://www.lockss.org/about")
 
-\[10\] CLOCKSS, #emph[How CLOCKSS Works];. #link("https://clockss.org/how-clockss-works/")
+\[12\] CLOCKSS, #emph[How CLOCKSS Works];. #link("https://clockss.org/how-clockss-works/")
 
-\[11\] Kiwix, #emph[About];. #link("https://kiwix.org/en/about/")
+\[13\] Kiwix, #emph[About];. #link("https://kiwix.org/en/about/")
 
-\[12\] IPFS, documentation, #emph[Persistence, permanence, and pinning];. #link("https://docs.ipfs.tech/concepts/persistence/")
+\[14\] IPFS, documentation, #emph[Persistence, permanence, and pinning];. #link("https://docs.ipfs.tech/concepts/persistence/")
 
-\[13\] #emph[Freenet];, whitepaper of 9 November 2026, \"Durable storage of cold state\" and \"Open Problems\".
+\[15\] #emph[Freenet];, whitepaper of 9 November 2026, \"Durable storage of cold state\" and \"Open Problems\".
 #link("https://freenet.org/pdf/freenet-whitepaper.pdf")
 
-\[14\] Reta Vortaro, article #emph[forges/i] (with #emph[forgeso] and #emph[neforgesumino];).
+\[16\] Reta Vortaro, article #emph[forges/i] (with #emph[forgeso] and #emph[neforgesumino];).
 #link("https://www.reta-vortaro.de/revo/art/forges.html")
 
-\[15\] Fundamento de Esperanto, grammar, English edition (alphabet; rule 10, the accent).
+\[17\] Fundamento de Esperanto, grammar, English edition (alphabet; rule 10, the accent).
 #link("https://www.akademio-de-esperanto.org/fundamento/gramatiko_angla.html") (retrieved 2026-12-28)
