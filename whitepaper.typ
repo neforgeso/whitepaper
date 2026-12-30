@@ -8,7 +8,7 @@
   date: none,
   status: "Draft",
   stand: "2026-12-30",
-  rev: "e1add55",
+  rev: "78655e3",
 )
 
 #emph[This paper says why neforgeso exists and what it wants to become. What it can do today is in the
@@ -189,9 +189,14 @@ once, on a poster, but in every line, to anybody who wants to check.
 And it is a question of time. Books outlast companies, and mostly also the programs with which they were once read. What is to be opened in
 a hundred years must not depend on a secret of today.
 
-neforgeso is therefore free software, published by falkOSS under AGPL-3.0-or-later: the program and its protocol library, so that
-improvements stay free for all. The description of the protocol is under CC BY 4.0, so that others can write a program of their own. One edition,
-everything included, no telemetry. A library does not report on its readers.
+neforgeso is therefore free software. It is published by #link("https://falkoss.org")[falkOSS];, which is being founded to
+work for the common good and measures itself against its #link("https://github.com/falkoss/manifesto")[manifesto];. falkOSS
+begins it and does not own the library. Later a foundation is to look after what is common.
+
+The program and its protocol library are under AGPL-3.0-or-later, so that improvements stay free for all. The
+description of the protocol is under CC BY 4.0, so that others can write a program of their own. The works keep the
+rights they have. To be kept here does not make a book free, and every catalogue says what may be done with it. One
+edition, everything included, no telemetry. A library does not report on its readers.
 
 == 7. The name
 <7-the-name>
