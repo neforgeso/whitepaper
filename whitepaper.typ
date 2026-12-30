@@ -8,7 +8,7 @@
   date: none,
   status: "Draft",
   stand: "2026-12-30",
-  rev: "4d52feb",
+  rev: "32e3e2a",
 )
 
 #emph[This paper says why neforgeso exists and what it wants to become. What it can do today is in the
@@ -122,8 +122,10 @@ Many people each keep a part of it, and the whole takes care that no part become
   lasts as long as somebody wants it to, and one sponsor is enough to begin with. Otherwise only what is popular would remain.
 - #strong[No state decides what may be read.] What is forbidden in one country today is taught in the schools of another. A ban can cost a work its
   places in one country; it does not remove it from the library.
-- #strong[Authors matter more than nations.] The library begins with what is free to share, and asks for consent where a work is
-  protected. A banned author who wants to be read is welcome.
+- #strong[Authors matter more than nations.] The library begins with what is free to share, and asks for consent where a
+  work is protected. A banned author who wants to be read is welcome. This binds everyone who runs a catalogue or a
+  node in the name of neforgeso. The protocol itself cannot check permission: it would need someone who grants it, and
+  whoever holds that switch can be put under pressure. So all who keep something answer for it themselves.
 - #strong[Nobody has to be a hero.] The copies that count are kept by those who can stand up for it openly. Promises name shelves, not titles,
   and whoever reads is not made into a distributor. Whoever keeps something in silence is not asked about it.
 
@@ -133,10 +135,15 @@ cannot give: as long as it has not been examined independently, no one in danger
 
 A library that does not forget owes something to people who want to be forgotten. It keeps what was published for
 everyone, not what was dragged out about someone. If such a thing gets in by mistake, the official catalogues drop it,
-say publicly that they removed something and why, and ask those who keep a copy to let it go. They cannot force
-anyone. That is the price of a library without a switch, and it is better to say so than to promise otherwise.
+say publicly that they removed something and why, without a word on what it was, and ask those who keep a copy to let
+it go. They cannot force anyone. That is the price of a library without a switch, and it is better to say so than to
+promise otherwise.
 
 There is no currency in it, and nothing to be earned by keeping a book. A library that lives on rewards ends with them.
+
+neforgeso does not start from nothing. Keys, signatures and the storing of files under their fingerprint come from
+#link("https://github.com/kernoid/kernoid")[kernoid];, the common foundation of the falkOSS projects. What neforgeso adds is
+what a library needs: catalogues, promises, and the counting of copies.
 
 == 5. The vision
 <5-the-vision>
