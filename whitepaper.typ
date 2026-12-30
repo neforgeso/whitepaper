@@ -8,7 +8,7 @@
   date: none,
   status: "Draft",
   stand: "2026-12-30",
-  rev: "32e3e2a",
+  rev: "e1add55",
 )
 
 #emph[This paper says why neforgeso exists and what it wants to become. What it can do today is in the
@@ -157,6 +157,10 @@ She learns of it from a short line: #emph[all copies complete];.
 A linguist has recorded the last eleven speakers of a language. Their archive has funding for three more years. Now it no longer
 hangs on that. It is enough that somebody, somewhere, thinks these voices ought to remain.
 
+An author\'s first book has been out of print for twenty years. The publisher is gone, the rights are theirs again, and
+no shop sells it any more. They give it to the library, with one sentence of consent. The next morning it stands in
+three countries.
+
 A novel is banned. It disappears from the shops, the libraries, the websites of the country. In the library it is
 noted that some copies have dropped out, and others elsewhere have taken their place. In the catalogue nothing changes. And a girl reads it
 at night, from a stick that a friend gave her, as others before her once read pale carbon copies.
@@ -164,8 +168,8 @@ at night, from a stick that a friend gave her, as others before her once read pa
 Once a year the attempt is made in public: people who did not build it try to raise the library again from what is left. If it fails,
 that is published, too. It is the only honest proof there is.
 
-It begins with the written word, because it is so small: what people have thought and told fits on surprisingly few disks. Sounds,
-pictures and films can follow; for them, too, it holds that somebody has to keep them.
+It begins with the written word, because it is so small: the text of a novel often takes less space than a single
+photo from a phone. Sounds, pictures and films can follow; for them, too, it holds that somebody has to keep them.
 
 At some point it should no longer matter who began it. The rules are published, others write programs of their own for them, a
 foundation looks after what is common, and if it goes astray, people carry on without it. #strong[That is the aim: a library
