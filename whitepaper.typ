@@ -8,7 +8,7 @@
   date: none,
   status: "Draft",
   stand: "2026-12-30",
-  rev: "f28aed5",
+  rev: "b82d78d",
 )
 
 #emph[This paper says why neforgeso exists and what it wants to become. What it can do today is in the
@@ -114,6 +114,11 @@ Many people each keep a part of it, and the whole takes care that no part become
 There are limits, too. Two things no official catalogue of neforgeso lists, whatever a country\'s law may say: depictions of the
 sexual abuse of children, and private data that exposes people against their will. And neforgeso promises nobody safety that it
 cannot give: as long as it has not been examined independently, no one in danger should rely on it.
+
+A library that does not forget owes something to people who want to be forgotten. It keeps what was published for
+everyone, not what was dragged out about someone. If such a thing gets in by mistake, the official catalogues drop it,
+say publicly that they removed something and why, and ask those who keep a copy to let it go. They cannot force
+anyone. That is the price of a library without a switch, and it is better to say so than to promise otherwise.
 
 There is no currency in it, and nothing to be earned by keeping a book. A library that lives on rewards ends with them.
 

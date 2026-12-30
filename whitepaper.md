@@ -118,6 +118,11 @@ There are limits, too. Two things no official catalogue of neforgeso lists, what
 sexual abuse of children, and private data that exposes people against their will. And neforgeso promises nobody safety that it
 cannot give: as long as it has not been examined independently, no one in danger should rely on it.
 
+A library that does not forget owes something to people who want to be forgotten. It keeps what was published for
+everyone, not what was dragged out about someone. If such a thing gets in by mistake, the official catalogues drop it,
+say publicly that they removed something and why, and ask those who keep a copy to let it go. They cannot force
+anyone. That is the price of a library without a switch, and it is better to say so than to promise otherwise.
+
 There is no currency in it, and nothing to be earned by keeping a book. A library that lives on rewards ends with them.
 
 ## 5. The vision
@@ -230,3 +235,5 @@ History).
 - OPEN: Jefferson's letter is quoted from a secondary page; the edition of his papers (Founders Online) could not be read automatically.
 - OPEN: how large a share of all literature fits on how many disks – measured so far on single books only.
 - OPEN: decision of the falkOSS shareholders to take neforgeso on as a project; which foundation, and when.
+- OPEN: asking those who keep a copy to let private data go (section 4) is new here; the protocol does not describe it
+  yet, and whether it is enough under the GDPR needs legal advice.
