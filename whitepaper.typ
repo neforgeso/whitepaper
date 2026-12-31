@@ -7,8 +7,8 @@
   version: "0.14",
   date: none,
   status: "Draft",
-  stand: "2026-12-30",
-  rev: "bb0ee9d",
+  stand: "2026-12-31",
+  rev: "24ebedc",
 )
 
 #emph[This paper says why neforgeso exists and what it wants to become. What it can do today is in the

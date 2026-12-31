@@ -283,8 +283,8 @@ History).
   volunteers.
 - OPEN: "what we have not found is the whole" – the search was not complete.
 - OPEN: Jefferson's letter is quoted from a secondary page; the edition of his papers (Founders Online) could not be read automatically.
-- OPEN: how small the written word is (section 5) – measured so far on single books only, about 0.7 MB for one as
-  text; how large a share of all literature fits on how many disks is not known.
+- OPEN: how small the written word is (section 5) – sixty books taken at random from Project Gutenberg have 0.43 MB
+  on average (measured 2026-12-28), books from publishers have not been measured; how large a share of all literature fits on how many disks is not known.
 - OPEN: decision of the falkOSS shareholders to take neforgeso on as a project; which foundation, and when.
 - OPEN: asking those who keep a copy to let private data go (section 4) is new here; the protocol does not describe it
   yet, and whether it is enough under the GDPR needs legal advice.
